@@ -1,0 +1,15 @@
+# Local membership database: may contain data entered while testing.
+/aurora_archive.db
+/aurora_archive.db-*
+*.db-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.vscode/
+.DS_Store
